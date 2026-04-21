@@ -1,0 +1,762 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FFFDD0;
+  color: #333;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+header h2{
+    font-size: 2em;
+    margin-right: 35vh;
+    font-family: Playfair Display, serif;
+}
+
+.logo{
+    color: #8B4513;
+}
+
+.information-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.information{
+    font-size: 1.5em;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: Cormorant Garamond, serif;
+}
+
+a.information{
+    text-decoration: none;
+    color: #333;
+}
+
+a.information:hover {
+    color: #8D6E63; 
+    display: inline-block; /* Necessário para o transform funcionar */
+    transform: translateY(-3px); /* Faz o link "subir" */
+    transition: 0.3s;
+}
+
+nav {
+  border-bottom: 0.5px solid rgba(100, 60, 20, 0.18);
+}
+
+main h1{
+    margin-top: 2rem;
+    font-size: 3em;
+    font-family: Playfair Display, serif;
+    
+}
+
+.hero-divider {
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #C8963E, transparent);
+  margin: 1.5rem auto;
+}
+
+
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.main-content {
+    display: flex;          /* Ativa o modo flexível */
+    align-items: center;    /* Alinha o texto e a imagem verticalmente ao centro */
+    justify-content: space-between; /* Cria um espaço entre o texto e a imagem */
+    gap: 40px;              /* Define uma distância fixa entre o texto e a imagem */
+    max-width: 1000px;      /* Opcional: limita a largura total do conteúdo */
+    margin: 0 auto;         /* Centraliza o container na tela */
+}
+
+/* Garante que o texto não fique espremido */
+.main-content > h1, 
+.main-content > p {
+    flex: 1; 
+}
+
+/* Controla o tamanho da div que segura a imagem */
+.main-content img {
+    max-width: 400px;       /* Ajuste conforme o tamanho da sua imagem */
+    width: 100%;
+    height: auto;
+    border-radius: 8px;     /* Opcional: deixa as bordas arredondadas */
+}
+
+.quadro-texto {
+    border: 2px solid #6F4E37;
+    padding: 20px;
+    background-color: #fffaf5;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #7A5C3E;
+    
+    /* ADICIONE ESTAS DUAS LINHAS ABAIXO: */
+    text-align: center;  /* Alinha o texto no meio, como na imagem */
+    margin: 0 auto;      /* Centraliza o quadro inteiro na tela */
+}
+
+.caixa-texto p {
+    margin: 0;                 /* Remove margens padrão dos parágrafos */
+}
+
+.ilustração {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    flex-direction: row;
+}
+
+.btn-primary, .btn-secondary, .btn-tertiary {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.85rem 2rem;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: #3E2712;
+  color: #F5EFE0;
+  border: 1px solid #3E2712;
+}
+.btn-primary:hover { background: #6B3E1F; }
+
+.btn-secondary {
+  background: transparent;
+  color: #3E2712;
+  border: 1px solid #A0693A;
+}
+.btn-secondary:hover { border-color: #3E2712; }
+
+.btn-tertiary {
+  background: #A0693A;
+  color: #F5EFE0;
+  border: 1px solid #3E2712;
+}
+.btn-tertiary:hover { background: #6B3E1F; }
+
+.sobre{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.section-tag {
+    font-family: 'Cormorant Garamond', serif;
+    color: #C8963E;
+    font-size: 0.9rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 400;
+  color: #3E2712;
+  margin-bottom: 0.5rem;
+}
+
+.section-title em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+.section-rule {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 auto 2.5rem;
+  width: 50%;
+}
+
+.section-rule::before,
+.section-rule::after {
+  content: '';
+  flex: 1;
+  height: 0.5px;
+  background: linear-gradient(to right, transparent, #C8963E);
+}
+
+.section-rule::after {
+  background: linear-gradient(to left, transparent, #C8963E);
+}
+
+.about-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+/* moldura da foto com borda deslocada */
+.about-img-frame {
+  position: relative;
+}
+.about-img-frame::before {
+  content: '';
+  position: absolute;
+  inset: -12px -12px 12px 12px;
+  border: 1px solid #E8C17A;
+  border-radius: 2px;
+  z-index: 0;
+}
+
+/* caixa da foto */
+.about-img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background: linear-gradient(160deg, #C8963E22, #6B3E1F44);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  border: 0.5px solid rgba(100, 60, 20, 0.18);
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* título do texto */
+.about-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #3E2712;
+  margin-bottom: 1.25rem;
+  line-height: 1.3;
+}
+.about-text h3 em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+/* parágrafos */
+.about-text p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #7A5C3E;
+  margin-bottom: 1.25rem;
+}
+
+/* estatísticas */
+.about-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  border-top: 0.5px solid rgba(100, 60, 20, 0.18);
+  padding-top: 1.5rem;
+}
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #3E2712;
+  display: block;
+}
+.stat-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7A5C3E;
+}
+
+.pequeno-freme{
+    margin-top: 75px;
+    background-color: #3E2712;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 100%;
+}
+.pequena-frese{
+    color: #F5EFE0;
+    font-size: 1.5rem;
+    font-weight: 300;
+    font-style: italic;
+    text-align: center;
+    width: 75%;
+    font-family: 'Playfair Display', serif;
+}
+
+.inicio-cardapio{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inicio-cardapio h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    color: #3E2712;
+    margin-bottom: 0.5rem;
+}
+
+.inicio-cardapio h2 em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+.inicio-cardapio p{
+    font-family: 'Cormorant Garamond', serif;
+    color: #a37629;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.20rem;
+  margin-top: 3rem;
+}
+
+.menu-card {
+  background: #EDE4CC;
+  border: 0.5px solid rgba(100, 60, 20, 0.18);
+  border-radius: 2px;
+  padding: 1.65rem 1.5rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: default;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(62, 39, 18, 0.1);
+}
+
+.menu-card-icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.menu-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #3E2712;
+  margin-bottom: 0.4rem;
+}
+
+.menu-card p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: #7A5C3E;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.menu-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: #C8963E;
+  font-weight: 600;
+}
+
+.inicio-espaco{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inicio-espaco h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #3E2712;
+    margin-bottom: 0.5rem;
+}
+
+.inicio-espaco h2 em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+.inicio-espaco p{
+    font-family: 'Cormorant Garamond', serif;
+    color: #a37629;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 11px;
+}
+.section-rule2 {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0 auto 2.7rem;
+  width: 50%;
+}
+
+.section-rule2::before,
+.section-rule2::after {
+  content: '';
+  flex: 1;
+  height: 0.5px;
+  background: linear-gradient(to right, transparent, #C8963E);
+}
+
+.section-rule2::after {
+  background: linear-gradient(to left, transparent, #C8963E);
+}
+
+.menu-card-img {
+    display: block; /* Importante para que o span aceite largura e altura */
+    width: 100%;
+    height: 250px; /* Altura fixa para alinhar todas as imagens */
+    overflow: hidden; /* Garante que o border-radius corte a imagem */
+    border-radius: 20px; /* Aumentei para ficar mais visível o arredondado */
+    margin-bottom: 30px;
+}
+
+/* Seleciona a imagem propriamente dita */
+.menu-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem esticar */
+    object-position: center; /* Centraliza a foto no corte */
+}
+
+.hours-wrap {
+  max-width: 560px;
+  margin: 2.5rem auto 0;
+  border: 0.5px solid rgba(100, 60, 20, 0.18);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.75rem;
+  border-bottom: 0.5px solid rgba(100, 60, 20, 0.18);
+}
+
+.hours-row:last-child {
+  border-bottom: none;
+}
+
+.hours-row:nth-child(even) {
+  background: #EDE4CC;
+}
+
+.hours-day {
+  font-weight: 500;
+  color: #3E2712;
+}
+
+.hours-time {
+  color: #7A5C3E;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+}
+
+.inicio-horarios{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inicio-horarios h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #3E2712;
+    margin-bottom: 0.5rem;
+}
+
+.inicio-horarios h2 em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+.inicio-horarios p{
+    font-family: 'Cormorant Garamond', serif;
+    color: #a37629;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 11px;
+}
+
+:root {
+    --bg-creme: #f3ece0;
+    --text-brown: #4a3728;
+    --whatsapp-green: #25d366;
+}
+
+.contato-section {
+    color: var(--text-brown);
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inicio-contato{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inicio-contato h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #3E2712;
+    margin-bottom: 0.5rem;
+}
+
+.inicio-contato h2 em {
+  font-style: italic;
+  color: #A0693A;
+}
+
+.inicio-contato p{
+    font-family: 'Cormorant Garamond', serif;
+    color: #a37629;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 11px;
+}
+
+/* Divisor com a estrelinha */
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    width: 200px;
+}
+
+.divider::before, .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--text-brown);
+    opacity: 0.3;
+}
+
+.star {
+    margin: 0 10px;
+    font-size: 0.8rem;
+}
+
+/* Grid de informações */
+.contato-grid {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 40px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contato-info {
+    text-align: left;
+    flex: 1;
+}
+
+.contato-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.contato-info p {
+    margin: 5px 0;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* Botão de WhatsApp */
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--whatsapp-green);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+footer {
+    height: 120px;
+  background: #3E2712;
+  color: #F5EFE0;
+  font-family: 'Cormorant Garamond', serif;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+footer h4{
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+footer h4 em { 
+  font-style: italic; 
+  color: #E8C17A; 
+}
+
+footer p {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+/* --- RESPONSIVIDADE (MEDIA QUERIES) --- */
+
+/* Ajustes para Tablets e Celulares Grandes */
+@media (max-width: 992px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    header h2 {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .about-wrap {
+        grid-template-columns: 1fr; /* Foto em cima, texto embaixo */
+        gap: 2rem;
+        padding: 0 20px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas em tablets */
+        padding: 0 20px;
+    }
+
+    .contato-grid {
+        gap: 40px;
+    }
+}
+
+/* Ajustes para Celulares Pequenos */
+@media (max-width: 600px) {
+    .information-container {
+        flex-wrap: wrap; /* Quebra os links do menu em várias linhas */
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .information {
+        font-size: 1.1em;
+        margin: 5px;
+    }
+
+    main h1 {
+        font-size: 2.2em;
+        text-align: center;
+    }
+
+    .quadro-texto {
+        width: 90%;
+        font-size: 1.1rem;
+    }
+
+    .ilustração {
+        flex-direction: column; /* Botões um embaixo do outro */
+        width: 80%;
+    }
+
+    .section-title, .inicio-cardapio h2 {
+        font-size: 2rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr; /* 1 coluna no celular */
+    }
+
+    .about-stats {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .contato-grid {
+        flex-direction: column; /* Endereço em cima de Contato */
+        align-items: center;
+        text-align: center;
+    }
+
+    .contato-info {
+        text-align: center;
+    }
+
+    .pequena-frese {
+        font-size: 1.1rem;
+        width: 90%;
+    }
+
+    .hours-wrap {
+        width: 95%;
+    }
+}
